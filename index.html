@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SafeGuard SOS Emergency Safety System" />
+    <title>SafeGuard SOS | Emergency Safety System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+      <div class="logo">
+        <span class="logo-icon" aria-label="SafeGuard SOS logo">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <defs>
+              <linearGradient
+                id="logoGradient"
+                x1="0%"
+                y1="0%"
+                x2="100%"
+                y2="100%"
+              >
+                <stop offset="0%" stop-color="#ff7a7a" />
+                <stop offset="100%" stop-color="#d7263d" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M32 6 L49 12.5 V30.5 C49 43 41.5 52 32 57 C22.5 52 15 43 15 30.5 V12.5 L32 6 Z"
+              fill="url(#logoGradient)"
+            />
+            <path
+              d="M23 21.5H41V27.5H31V31.5C35.8 31.8 39 34.5 39 39C39 43.7 35.6 46.5 30.5 46.5C25.5 46.5 22 43.8 22 39.5H27C27 41.9 28.5 43.2 30.8 43.2C33.3 43.2 34.5 42 34.5 39.6C34.5 36.7 32.8 35.6 28.8 35.1L27.2 34.9V29.2H39V24.2H23V21.5Z"
+              fill="#fff"
+            />
+          </svg>
+        </span>
+        <div>
+          <strong>SafeGuard</strong>
+          <small>SOS Safety System</small>
+        </div>
+      </div>
+
+      <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#quick-help">Quick Help</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="people-safety.html">People SOS</a>
+        <a href="vehicle-emergency.html">Vehicle SOS</a>
+        <a href="#contacts">Contacts</a>
+        <a href="#history">History</a>
+        <a href="#tips">Tips</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn">☰</button>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <span class="badge">● EMERGENCY SAFETY TECHNOLOGY</span>
+
+        <h1>Your Safety.<br /><span>One Tap Away.</span></h1>
+
+        <p>
+          A smart emergency SOS system for people, families and vehicles. Share
+          your emergency status and location with trusted contacts.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="btn danger" href="people-safety.html">🆘 PEOPLE SAFETY SOS</a>
+          <a class="btn secondary" href="vehicle-emergency.html">
+            🚗 VEHICLE EMERGENCY SOS
+          </a>
+          <a class="btn call-btn" href="tel:112">📞 CALL 112</a>
+          <button class="btn siren-btn" type="button" data-siren-toggle aria-pressed="false">
+            🔊 <span class="siren-label" data-on="STOP SIREN" data-off="EMERGENCY SIREN">EMERGENCY SIREN</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="radar"></div>
+        <div class="phone">
+          <div class="phone-top"></div>
+          <div class="phone-screen">
+            <div class="mini-status">SAFEGUARD</div>
+            <div class="mini-sos">SOS</div>
+            <div class="mini-location">📍 GPS ACTIVE</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= QUICK HELP ================= -->
+    <section id="quick-help" class="section">
+      <div class="section-title">
+        <span>QUICK HELP</span>
+        <h2>Who needs help?</h2>
+        <p>
+          Choose the situation. Call the right helpline or alert your trusted
+          contacts in one tap.
+        </p>
+      </div>
+
+      <div class="help-grid">
+        <article class="help-card women">
+          <div class="help-icon" aria-hidden="true">👩</div>
+          <h3>Women Safety</h3>
+          <small>महिला सुरक्षा</small>
+          <p>Feeling unsafe, followed or harassed.</p>
+          <div class="help-actions">
+            <a class="btn danger" href="tel:1091">📞 Call 1091</a>
+            <a class="btn outline" href="people-safety.html?type=Women%20Safety&auto=1">🆘 Alert contacts</a>
+          </div>
+        </article>
+
+        <article class="help-card children">
+          <div class="help-icon" aria-hidden="true">🧒</div>
+          <h3>Child Help</h3>
+          <small>बाल सहायता</small>
+          <p>A child is lost, hurt or being mistreated.</p>
+          <div class="help-actions">
+            <a class="btn danger" href="tel:1098">📞 Call 1098</a>
+            <a class="btn outline" href="people-safety.html?type=Child%20Help&auto=1">🆘 Alert contacts</a>
+          </div>
+        </article>
+
+        <article class="help-card elderly">
+          <div class="help-icon" aria-hidden="true">🧓</div>
+          <h3>Senior Citizens</h3>
+          <small>वरिष्ठ नागरिक</small>
+          <p>An elderly person needs help or is alone.</p>
+          <div class="help-actions">
+            <a class="btn danger" href="tel:14567">📞 Call 14567</a>
+            <a class="btn outline" href="people-safety.html?type=Senior%20Citizen&auto=1">🆘 Alert contacts</a>
+          </div>
+        </article>
+
+        <article class="help-card disaster">
+          <div class="help-icon" aria-hidden="true">🌊</div>
+          <h3>Disaster</h3>
+          <small>आपदा</small>
+          <p>Flood, cyclone, landslide or fire nearby.</p>
+          <div class="help-actions">
+            <a class="btn danger" href="tel:1078">📞 Call 1078</a>
+            <a class="btn outline" href="people-safety.html?type=Disaster&auto=1">🆘 Alert contacts</a>
+          </div>
+        </article>
+
+        <article class="help-card quake">
+          <div class="help-icon" aria-hidden="true">🏚️</div>
+          <h3>Earthquake</h3>
+          <small>भूकंप</small>
+          <p>Shaking has stopped and people are trapped or hurt.</p>
+          <div class="help-actions">
+            <a class="btn danger" href="tel:112">📞 Call 112</a>
+            <a class="btn outline" href="people-safety.html?type=Earthquake&auto=1">🆘 Alert contacts</a>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="sub-heading">Important helpline numbers</h3>
+      <div class="number-grid">
+        <a class="number-tile" href="tel:112"><strong>112</strong><span>All emergencies</span></a>
+        <a class="number-tile" href="tel:100"><strong>100</strong><span>Police</span></a>
+        <a class="number-tile" href="tel:101"><strong>101</strong><span>Fire</span></a>
+        <a class="number-tile" href="tel:102"><strong>102</strong><span>Ambulance</span></a>
+        <a class="number-tile" href="tel:108"><strong>108</strong><span>Emergency ambulance</span></a>
+        <a class="number-tile" href="tel:1091"><strong>1091</strong><span>Women helpline</span></a>
+        <a class="number-tile" href="tel:181"><strong>181</strong><span>Women in distress</span></a>
+        <a class="number-tile" href="tel:1098"><strong>1098</strong><span>Childline</span></a>
+        <a class="number-tile" href="tel:14567"><strong>14567</strong><span>Senior citizens</span></a>
+        <a class="number-tile" href="tel:1078"><strong>1078</strong><span>Disaster management</span></a>
+        <a class="number-tile" href="tel:1033"><strong>1033</strong><span>Highway helpline</span></a>
+        <a class="number-tile" href="tel:1930"><strong>1930</strong><span>Cyber crime</span></a>
+      </div>
+    </section>
+
+    <!-- ================= DASHBOARD ================= -->
+    <section id="dashboard" class="section">
+      <div class="section-title">
+        <span>CONTROL CENTER</span>
+        <h2>Emergency Dashboard</h2>
+        <p>Monitor your safety status and emergency information.</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">👥</div>
+          <div>
+            <h3 id="contactCount">0</h3>
+            <p>Emergency Contacts</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">🚨</div>
+          <div>
+            <h3 id="eventCount">0</h3>
+            <p>SOS Events</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">🛡️</div>
+          <div>
+            <h3 id="statusText">SAFE</h3>
+            <p>Current Status</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">📍</div>
+          <div>
+            <h3 id="locationState">OFF</h3>
+            <p>Location</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="card profile-card">
+          <div class="card-header">
+            <h3>👤 User Information</h3>
+          </div>
+
+          <div class="profile-form">
+            <input id="userName" type="text" placeholder="Full Name" />
+            <input id="userMobile" type="tel" placeholder="Mobile Number" />
+            <input id="userEmail" type="email" placeholder="Email" />
+            <button class="btn primary" onclick="saveProfile()">
+              Save Profile
+            </button>
+          </div>
+
+          <div id="profileDisplay" class="profile-display">
+            No profile saved.
+          </div>
+        </div>
+
+        <div class="card location-card">
+          <div class="card-header">
+            <h3>📍 Current Location</h3>
+            <span id="locationBadge" class="status-badge">OFF</span>
+          </div>
+
+          <div class="location-data">
+            <div>
+              <span>Latitude</span>
+              <strong id="latitude">---</strong>
+            </div>
+
+            <div>
+              <span>Longitude</span>
+              <strong id="longitude">---</strong>
+            </div>
+
+            <div>
+              <span>Accuracy</span>
+              <strong id="accuracy">---</strong>
+            </div>
+          </div>
+
+          <div class="button-row">
+            <button class="btn primary" onclick="getCurrentLocation()">
+              📍 Get My Location
+            </button>
+
+            <button class="btn outline" onclick="openMap()">🗺️ Open Map</button>
+          </div>
+
+          <p id="locationMessage" class="small-message">
+            Location permission will be requested when you press the button.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTS ================= -->
+    <section id="contacts" class="section">
+      <div class="section-title">
+        <span>TRUSTED PEOPLE</span>
+        <h2>Emergency Contacts</h2>
+        <p>Add people who should receive your emergency information.</p>
+      </div>
+
+      <div class="contacts-grid">
+        <div class="card contact-form">
+          <h3>Add Emergency Contact</h3>
+
+          <input id="contactName" type="text" placeholder="Contact Name" />
+          <input id="relationship" type="text" placeholder="Relationship" />
+          <input id="contactMobile" type="tel" placeholder="Mobile Number" />
+          <input id="contactEmail" type="email" placeholder="Email" />
+          <input id="whatsappNumber" type="tel" placeholder="WhatsApp Number" />
+
+          <button class="btn primary full" onclick="saveContact()">
+            + Add Contact
+          </button>
+        </div>
+
+        <div>
+          <div id="contactsList" class="contact-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HISTORY ================= -->
+    <section id="history" class="section">
+      <div class="section-title">
+        <span>ACTIVITY LOG</span>
+        <h2>Emergency History</h2>
+        <p>Previous emergency events stored in your browser.</p>
+      </div>
+
+      <div class="card history-card">
+        <div class="history-top">
+          <h3>Emergency Events</h3>
+          <button class="btn danger-small" onclick="clearHistory()">
+            Clear History
+          </button>
+        </div>
+
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Type</th>
+                <th>Location</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+
+            <tbody id="historyTable"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SAFETY TIPS ================= -->
+    <section id="tips" class="section">
+      <div class="section-title">
+        <span>STAY PREPARED</span>
+        <h2>Safety Tips</h2>
+        <p>Short steps you can follow when things go wrong.</p>
+      </div>
+
+      <div class="tips-grid">
+        <div class="card tip-card">
+          <h3>📞 When you call 112</h3>
+          <ol>
+            <li>Say what happened in one sentence.</li>
+            <li>Tell your exact location or a nearby landmark.</li>
+            <li>Stay on the line until they tell you to hang up.</li>
+          </ol>
+        </div>
+
+        <div class="card tip-card">
+          <h3>🏚️ During an earthquake</h3>
+          <ol>
+            <li>Drop to your hands and knees.</li>
+            <li>Take cover under a strong table and protect your head.</li>
+            <li>Hold on until the shaking stops.</li>
+            <li>Stay away from windows and heavy shelves.</li>
+          </ol>
+        </div>
+
+        <div class="card tip-card">
+          <h3>🚗 After a road accident</h3>
+          <ol>
+            <li>Switch on hazard lights and move to a safe place.</li>
+            <li>Call 112 or 108 and share your location.</li>
+            <li>Do not move a seriously hurt person unless there is fire or danger.</li>
+          </ol>
+        </div>
+
+        <div class="card tip-card">
+          <h3>👩 If you feel unsafe</h3>
+          <ol>
+            <li>Move to a lit, crowded place.</li>
+            <li>Send your location to a trusted contact.</li>
+            <li>Call 1091 or 112. Use the siren to draw attention.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <div class="footer-logo">
+        <span class="footer-logo-mark" aria-label="SafeGuard SOS logo">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <defs>
+              <linearGradient
+                id="footerLogoGradient"
+                x1="0%"
+                y1="0%"
+                x2="100%"
+                y2="100%"
+              >
+                <stop offset="0%" stop-color="#ff7a7a" />
+                <stop offset="100%" stop-color="#d7263d" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M32 6 L49 12.5 V30.5 C49 43 41.5 52 32 57 C22.5 52 15 43 15 30.5 V12.5 L32 6 Z"
+              fill="url(#footerLogoGradient)"
+            />
+            <path
+              d="M23 21.5H41V27.5H31V31.5C35.8 31.8 39 34.5 39 39C39 43.7 35.6 46.5 30.5 46.5C25.5 46.5 22 43.8 22 39.5H27C27 41.9 28.5 43.2 30.8 43.2C33.3 43.2 34.5 42 34.5 39.6C34.5 36.7 32.8 35.6 28.8 35.1L27.2 34.9V29.2H39V24.2H23V21.5Z"
+              fill="#fff"
+            />
+          </svg>
+        </span>
+        SafeGuard SOS
+      </div>
+
+      <p>
+        This application is a safety-support tool and does not replace emergency
+        services.
+      </p>
+
+      <p>
+        In a real emergency, contact the appropriate local emergency service.
+      </p>
+
+      <div class="footer-contact">
+        <a class="footer-phone" href="tel:+919227106184">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .6 3.6 1 1 0 0 1-.2 1z"
+              fill="currentColor"
+            />
+          </svg>
+          +91 92271 06184
+        </a>
+
+        <div class="footer-socials" aria-label="Social media">
+          <span class="footer-social-icon" role="img" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" />
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+              <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="footer-social-icon" role="img" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M5 8.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM3.8 10h2.4v10H3.8zm4.5 0h2.3v1.4h.1a2.6 2.6 0 0 1 2.4-1.6c2.5 0 3 1.6 3 3.8V20h-2.4v-5.7c0-1.4 0-2.5-1.5-2.5s-1.7 1.2-1.7 2.4V20H8.3z"
+                fill="currentColor"
+              />
+            </svg>
+          </span>
+          <a
+            class="footer-social-icon"
+            href="https://wa.me/919227106184"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Chat with SafeGuard SOS on WhatsApp"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 2a9.8 9.8 0 0 0-8.4 14.8L2.3 22l5.3-1.4A10 10 0 1 0 12 2Zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3A8 8 0 1 1 12 19.8Zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7.1 7.1 0 0 1-1.3-1.6c-.1-.2 0-.3.1-.4l.4-.5.3-.4c.1-.1 0-.3 0-.4s-.5-1.3-.7-1.8c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3s-.8.8-.8 1.9.8 2.2.9 2.4a9.8 9.8 0 0 0 3.7 3.3c.5.2.9.4 1.2.5.5.2 1 .2 1.4.1.4-.1 1.4-.6 1.6-1.1s.2-1 .1-1.1-.2-.2-.4-.3Z"
+                fill="currentColor"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <small>© 2026 SafeGuard SOS | College Project Demo</small>
+    </footer>
+
+    <!-- ================= TOAST ================= -->
+    <div id="toast" class="toast"></div>
+
+    <!-- ================= SIREN + QUICK CALL ================= -->
+    <div id="sirenBanner" class="siren-banner hidden" role="alert">
+      <span>🚨 EMERGENCY SIREN IS ON</span>
+      <button type="button" data-siren-toggle>STOP SIREN</button>
+    </div>
+
+    <div class="fab-group">
+      <button class="fab fab-siren" type="button" data-siren-toggle aria-pressed="false" aria-label="Turn emergency siren on or off">
+        🔊 <span class="fab-text siren-label" data-on="Stop siren" data-off="Siren">Siren</span>
+      </button>
+      <a class="fab fab-call" href="tel:112" aria-label="Call emergency number 112">
+        📞 <span class="fab-text">Call 112</span>
+      </a>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
